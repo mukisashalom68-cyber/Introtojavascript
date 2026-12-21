@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MY STUDENT APP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="app">
+        <header class="app-header">
+            <h1>MY STUDENT APP</h1>
+            <h2>Welcome To My Student App!</h2>
+            <p>Enter your name ,use the calculator, and try the color changer below.</p>
+        </header>
+
+        <div class="app-layout">
+            <section class="panel">
+                <h2>1. Personalized Greeting</h2>
+                <input id="studentName" type="text" placeholder="Enter your name"> <button id="greetButton">Greet me</button>
+                <div class="greeting-message">
+                    <p id="greetingMessage" class="hello-message">ENTER YOUR NAME.</p>
+                    <p>Welcome to your webpage</p>
+                </div>
+            </section>
+
+            <section class="panel">
+                <h2>2. Simple Calculator</h2>
+                <input id="num1" type="number" placeholder="Enter first number">
+                <input id="num2" type="number" placeholder="Enter second number">
+                <div class="button-group">
+                    <button id="addButton">Add</button>
+                    <button id="subtractButton">Subtract</button>
+                    <button id="multiplyButton">Multiply</button>
+                    <button id="divideButton">Divide</button>
+                </div>
+                <div id="result" role="status" aria-live="polite">Result: 0</div>
+            </section>
+
+            <section class="panel color-changer-panel">
+                <h2>3. Background Color Changer</h2>
+                <button id="changeColorButton">Change Background Color</button>
+                <button id="resetColorButton">Reset Background Color</button>
+            </section>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
